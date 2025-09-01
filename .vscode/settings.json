@@ -1,0 +1,14 @@
+{
+  "editor.formatOnPaste": false,
+  "editor.formatOnSave": true,
+  "typescript.format.enable": false,
+  "javascript.format.enable": false,
+  "json.format.enable": false,
+  "less.format.enable": false,
+  "scss.format.enable": false,
+  "css.format.enable": false,
+  "html.format.enable": false,
+  "dart.enableSdkFormatter": false,
+  "editor.defaultFoldingRangeProvider": "DanielSanMedium.dscodegpt",
+  "prettier.bracketSpacing": false
+}
